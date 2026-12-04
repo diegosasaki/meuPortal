@@ -1,28 +1,79 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
+    <link rel="icon" type="image/png" href="./imgs/logo-senai.png">
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Portal Educacional SENAI | Login</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- Controle para fechar o vídeo -->
+    <input type="checkbox" id="fecharVideo">
+
+    <!-- Pop-up do vídeo -->
+    <div class="video-popup">
+
+        <div class="video-container">
+
+            <!-- Botão fechar -->
+            <label for="fecharVideo" class="botao-fechar" title="Fechar vídeo">
+                &times;
+            </label>
+
+            <!-- Título -->
+            <h1>Conheça o portal</h1>
+
+            <!-- Descrição -->
+            <p>Assista ao vídeo antes de fazer o seu login.</p>
+
+            <!-- Vídeo do YouTube -->
+            <iframe src="https://www.youtube.com/embed/pbnaDhTSepA?autoplay=1&mute=1&rel=0"
+                title="Conheça o portal" allow="autoplay; encrypted-media; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+
+    <!-- Fundo do site -->
     <div class="fundo fundo-esquerda"></div>
     <div class="fundo fundo-direita"></div>
+
+    <!-- Tela de login -->
     <main class="login">
+
         <h1>Bem-vindo ao</h1>
+
         <img src="imgs/logo-portal-senai.png" alt="Logo Senai" class="logo">
+
         <h2>Faça seu Login e conheça as novidades</h2>
 
         <form>
+
             <input type="text" placeholder="___.___.___-__">
-            <input type="password" placeholder="• • • • •">
+
+            <input type="password" placeholder="• • • • • • • • •">
+
             <button>Entrar</button>
+
         </form>
 
-        <p class="links">Não tenho acesso. <a href="#">O que fazer?</a></p>
+        <p class="links">
+            Não tenho acesso. <a href="#">O que fazer?</a>
+        </p>
+
         <a href="#">Esqueci minha senha</a>
+
     </main>
+
 </body>
+
 </html>

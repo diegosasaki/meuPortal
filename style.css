@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    
+
 }
 
 body {
@@ -12,7 +12,7 @@ body {
     display: flex;
     justify-content: center;
     background-color: #fff;
- }
+}
 
 .fundo {
     position: fixed;
@@ -47,7 +47,7 @@ body {
     font-size: 17.5px;
     font-weight: normal;
     text-transform: uppercase;
- }
+}
 
 .logo {
     display: block;
@@ -56,8 +56,8 @@ body {
     margin: 0 auto 36px;
 }
 
-.login h2{
-     font-size: 17.5px;
+.login h2 {
+    font-size: 17.5px;
     font-weight: normal;
     text-transform: uppercase;
     margin-left: auto;
@@ -66,8 +66,9 @@ body {
 }
 
 
-input[type="text"], input[type="password"] {
-    
+input[type="text"],
+input[type="password"] {
+
     display: block;
     width: 320px;
     margin-left: auto;
@@ -78,15 +79,16 @@ input[type="text"], input[type="password"] {
     color: #333;
     background-color: rgba(255, 255, 255, 0.88);
     border: 1px solid #c8c8c8;
-    
+
 }
 
 
-input[type="text"]:focus, input[type="password"]:focus {
-    
+input[type="text"]:focus,
+input[type="password"]:focus {
+
     outline: none;
     border: 3px solid #4aa3e8;
-    
+
 }
 
 button {
@@ -97,7 +99,7 @@ button {
     font-weight: bold;
     font-style: italic;
     color: #fff;
-    
+
     background-color: #d73220;
     border: none;
     cursor: pointer;
@@ -115,10 +117,98 @@ button:hover {
     margin-bottom: 10px;
 }
 
-.links a, a {
+.links a,
+a {
     color: #d73220;
 }
 
+/* Esconder o checkbox */
+#fecharVideo {
+    display: none;
+}
 
+/* Fundo escuro */
+.video-popup {
+    position: fixed;
+    inset: 0;
 
+    background: rgba(0, 0, 0, 0.75);
 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+    padding: 20px;
+}
+
+/* Caixa branca */
+.video-container {
+    position: relative;
+
+    width: 90%;
+    max-width: 750px;
+
+    background: #fff;
+
+    padding: 40px;
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+/* Botão X */
+.botao-fechar {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+
+    color: #000;
+    font-size: 30px;
+
+    cursor: pointer;
+    line-height: 1;
+}
+
+.botao-fechar:hover {
+    color: #d73220;
+}
+
+/* Título */
+.video-container h1 {
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    color: rgba(0, 0, 0, 0.75);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+/* Parágrafo */
+.video-container p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: rgba(0, 0, 0, 0.75);
+    margin-bottom: 25px;
+}
+
+/* Vídeo */
+/* Vídeo do YouTube */
+.video-container iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    display: block;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Fechar janela */
+#fecharVideo:checked+.video-popup {
+    display: none;
+}
+
+@media (max-width: 320px) {
+    .login {
+        background-color: #4aa3e8;
+    }
+}
